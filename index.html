@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Manager</h1>
+
+        <div class="form-box">
+
+            <h2>Add Student</h2>
+
+            <h4>All Students: <span id="count">0</span></h4>
+
+            <form onsubmit="handleSubmit(event)">
+
+                <label>Name:</label>
+                <input type="text" id="username" name="username"
+                       placeholder="Enter student name" required>
+
+                <label>Mobile:</label>
+                <input type="text" id="mobile" name="mobile"
+                       placeholder="Enter mobile number" required>
+
+                <label>Address:</label>
+                <input type="text" id="address" name="address"
+                       placeholder="Enter address" required>
+
+                <input type="submit" id="btn" value="Add Student">
+
+            </form>
+
+        </div>
+
+        <div class="students-box">
+
+            <h2>All Students</h2>
+
+            <ul></ul>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.5.1/axios.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
